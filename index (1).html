@@ -8437,7 +8437,29 @@
        Consola Firebase → Configuración del proyecto → Tus apps → App web (</>)
        → «Configuración del SDK» → copie el objeto y péguelo reemplazando el de abajo.
     ========================================================================= */
-    // ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼  PEGUE AQUÍ SU firebaseConfig  ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+    // ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyB9gVUpV4Agw6no3HKiALugnINh76z5rL4",
+    authDomain: "neuro316.firebaseapp.com",
+    projectId: "neuro316",
+    storageBucket: "neuro316.firebasestorage.app",
+    messagingSenderId: "206811845909",
+    appId: "1:206811845909:web:fdece94d0385a099bf051c",
+    measurementId: "G-DYHLLSF4X3"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>  ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
     const firebaseConfig = {
         apiKey: "PEGUE_AQUI_SU_apiKey",
         authDomain: "SU-PROYECTO.firebaseapp.com",
